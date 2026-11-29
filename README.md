@@ -9,6 +9,8 @@
 [![→ BACKEND](https://img.shields.io/badge/→_BACKEND-0F766E?style=for-the-badge)](BACKEND.md)
 [![→ EMBEDDED](https://img.shields.io/badge/→_EMBEDDED-D97706?style=for-the-badge)](EMBEDDED.md)
 
+<a href="https://www.buymeacoffee.com/kauemurakami" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+
 > **Clean principles. Minimal ceremony. Clear responsibilities.**
 
 Minimal Architecture is a responsibility-driven approach to organizing software around **Clean Architecture principles**, while keeping the implementation practical, readable, and adaptable to different technologies.
